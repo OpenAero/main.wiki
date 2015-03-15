@@ -32,12 +32,10 @@ For creating rule checking files, knowledge of Javascript or SVG are not require
 
 All rule files are named ruleYY-XXX.js where YY is the year and XXX the rules name. For Glider the rules name always starts with "glider-". So the rules for 2013 CIVA Glider are in rules13-glider-civa.js
 
-In the [https://code.google.com/p/open-aero/downloads/list downloads section], a PHP script can be found which can convert OLAN rules files to OpenAero format.
+A description of the format can be found at the beginning of the rulesYY.js file, which is available in the [https://github.com/OpenAero/main source code]. In the source code you can also find various other (national) rule files to help you get started.
 
-A description of the format can be found at the beginning of the rulesYY.js file, which is available in the [http://code.google.com/p/open-aero/source/browse/#git%2Frules source code]. In the source code you can also find various other (national) rule files to help you get started.
-
-As of OpenAero version 1.3.4 it's possible to import rule files into OpenAero from the browser. This is done through _Import rules file_ which can be found in the _Tools_ menu.
-A message will be presented indicating success or failure. The rules that have been loaded can also be checked through Chrome's Javascript Console (in *Chrome's* Tools menu). 
+As of OpenAero version 1.3.4 it's possible to import rule files into OpenAero from the browser. This is done through "Import rules file" which can be found in the "Tools" menu.
+A message will be presented indicating success or failure. The rules that have been loaded can also be checked through Chrome's Javascript Console (in Chrome's Tools menu). 
 
 After checking your rule file for correctness, you can send it to openaero.devel@gmail.com to have it added to the next version of OpenAero.
 
@@ -45,7 +43,7 @@ After checking your rule file for correctness, you can send it to openaero.devel
 = Installing OpenAero locally =
 
 For regular users, OpenAero should be run from www.openaero.net . This assures the latest version is always available.
-Developers however may want a local copy to see how changes to the code work out. Explanations on how to create a local copy of the source code can be found on the [http://code.google.com/p/open-aero/source/checkout Source Checkout page].
+Developers however may want a local copy to see how changes to the code work out. Explanations on how to create a local copy of the source code can be found on the [https://github.com/OpenAero/main Source page].
 
 Once a copy has been made, OpenAero can be opened by opening the local index.html page from the OpenAero directory. Alternatively, the OpenAero directory can be put under your own webserver's directory and accessed by going to http://localhost/OpenAero
 
