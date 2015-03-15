@@ -19,22 +19,22 @@ Go to [http://openaero.net openaero.net] and you immediately have access to the 
 As of version 1.2.3 it is usually not necessary (and not recommended) to separately download OpenAero. It will be automatically installed in your browser and available for offline use whenever you visit [http://www.openaero.net www.openaero.net]. This will also ensure you always have the latest version.
 
 If you do want to download OpenAero separately:
-  * download OpenAero as a single ZIP file from [https://code.google.com/p/open-aero/source/browse/ Browse Source]
+  * download OpenAero as a single ZIP file from https://github.com/OpenAero/main
   * unzip the ZIP file to a location of your choice. As an example we will use "My Documents" (Windows)
   * Open the openaero folder in My Documents
-  * If you have Google Chrome as your default browser, just click OpenAero.html
-  * If you have another browser as your default, right-click OpenAero.html and choose "Open with Google Chrome"
+  * If you have Google Chrome as your default browser, just click index.html
+  * If you have another browser as your default, right-click index.html and choose "Open with Google Chrome"
   * You can now create a bookmark/link for OpenAero in your browser
 
 = Offline use on your own webserver =
 
 When running OpenAero in your own webserver saving files is more convenient. Follow the instructions above but unzip the folder to a location in your webserver's html directory. Your webserver must support PHP.
-You can now use OpenAero from http://localhost/your/path
+You can now use OpenAero from http://localhost/yourPath
 
 = Installation and usage problems =
 
 If you encounter any problems please do not hesitate to:
-  * check the [http://code.google.com/p/open-aero/issues/list Known issues]
+  * check the Known issues : https://github.com/OpenAero/main/issues
   * add a new issue when your problem/request is not present
 
 OpenAero is under full development. Expect many more features in the near future!
