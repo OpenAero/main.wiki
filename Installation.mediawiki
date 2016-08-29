@@ -6,7 +6,7 @@ OpenAero does not need traditional installation and can be used on many differen
 
 = Details =
 
-The best supported browser is [http://www.google.com/chrome Google Chrome] which is available for Windows, OSX, Linux, [https://itunes.apple.com/en/app/chrome/id535886823 iOS] and [https://play.google.com/store/apps/details?id=com.android.chrome Android]. Other modern browsers may also run OpenAero, however there are some known issues with Internet Explorer, Firefox and Safari browsers.
+The best supported browser is [http://www.google.com/chrome Google Chrome] which is available for Windows, OSX, Linux, [https://itunes.apple.com/en/app/chrome/id535886823 iOS] and [https://play.google.com/store/apps/details?id=com.android.chrome Android]. Other modern browsers may also run OpenAero, however there are some known issues with Internet Explorer, and Safari browsers.
 
 There are two ways of using OpenAero; online and offline.
 
@@ -16,7 +16,7 @@ Go to [http://openaero.net openaero.net] and you immediately have access to the 
 
 = Offline use =
 
-As of version 1.2.3 it is usually not necessary (and not recommended) to separately download OpenAero. It will be automatically installed in your browser and available for offline use whenever you visit [http://www.openaero.net www.openaero.net]. This will also ensure you always have the latest version.
+It is not necessary (and not recommended) to separately download OpenAero. It will be automatically installed in your browser and available for offline use whenever you visit [http://openaero.net openaero.net]. This will also ensure you always have the latest version.
 
 If you do want to download OpenAero separately:
   * download OpenAero as a single ZIP file from https://github.com/OpenAero/main
@@ -28,7 +28,7 @@ If you do want to download OpenAero separately:
 
 = Offline use on your own webserver =
 
-When running OpenAero in your own webserver saving files is more convenient. Follow the instructions above but unzip the folder to a location in your webserver's html directory. Your webserver must support PHP.
+Follow the instructions above but unzip the folder to a location in your webserver's html directory.
 You can now use OpenAero from http://localhost/yourPath
 
 = Installation and usage problems =
