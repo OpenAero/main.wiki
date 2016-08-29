@@ -42,7 +42,7 @@ After checking your rule file for correctness, you can send it to openaero.devel
 
 = Installing OpenAero locally =
 
-For regular users, OpenAero should be run from www.openaero.net . This assures the latest version is always available.
+For regular users, OpenAero should be run from openaero.net . This assures the latest version is always available.
 Developers however may want a local copy to see how changes to the code work out. Explanations on how to create a local copy of the source code can be found on the [https://github.com/OpenAero/main Source page].
 
 Once a copy has been made, OpenAero can be opened by opening the local index.html page from the OpenAero directory. Alternatively, the OpenAero directory can be put under your own webserver's directory and accessed by going to http://localhost/OpenAero
@@ -53,25 +53,25 @@ Once a copy has been made, OpenAero can be opened by opening the local index.htm
 Before diving right in, please take some time to get familiar with OpenAero's code. All of it is heavily commented so it should be possible to get a quick grasp of it workings. The main files are:
 
 BASE:
-  * *index.html*    Main page. Holds menus, predefined dialogs etc
+  * index.html        Main page. Holds menus, predefined dialogs etc
 CONFIGURATION:
-  * *config.js*        All configuration options etc
-  * *examples.js*      Example sequences
-  * *figuresYY.js*     Figure definitions for year YY
-  * *logo.js*          Logo definitions, mostly as SVG
-  * *language/en.js*   Holds English user interaction texts
-  * *language/_XX_.js* Holds language XX user interaction texts
-  * *rules/rulesYY.js* Default rules and explanation of rules files format
-  * *rules/rulesYY-_rules_.js* Specific (country) rule sets
+  * config.js         All configuration options etc
+  * examples.js       Example sequences
+  * figuresYY.js      Figure definitions for year YY
+  * logo.js           Logo definitions, mostly as SVG
+  * language/en.js    Holds English user interaction texts
+  * language/_XX_.js  Holds language XX user interaction texts
+  * rules/rulesYY.js  Default rules and explanation of rules files format
+  * rules/rulesYY-_rules_.js  Specific (country) rule sets
 SOFTWARE:
-  * *OpenAero.js*   The core of the system. All functions, user interaction etc
-  * *jszip.js*      Used to create ZIP files (e.g. for _Save figs separate_)
-  * *sprintf.js*    Used to create text with substitutions
-  * *vkbeautify.js* Used to create good-looking XML output
+  * OpenAero.js       The core of the system. All functions, user interaction etc
+  * jszip.js          Used to create ZIP files (e.g. for _Save figs separate_)
+  * sprintf.js        Used to create text with substitutions
+  * vkbeautify.js     Used to create good-looking XML output
 STYLING:
-  * *OpenAero.css*  Main css file with all general declarations
-  * *desktop.css*   CSS for desktop use only
-  * *mobile.css*    CSS for mobile use only
+  * general.css       Main css file with all general declarations
+  * desktop.css       CSS for desktop use only
+  * mobile.css        CSS for mobile use only
 
 So with respect to programming, most action takes place in OpenAero.js. To improve readability and prevent code repetitions many separate functions are used. Any action will usually have the effect of calling a number of these functions.
 
