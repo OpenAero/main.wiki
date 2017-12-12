@@ -21,7 +21,7 @@ All drawing is done in SVG images. SVG has several advantages over other formats
 
 To develop new functions of OpenAero, with the exception of new rules, a good understanding of Javascript, CSS, the HTML5 DOM and SVG are important. There are many resources and programming tips to be found online.
 
-The current stable version of OpenAero can be found at http://openaero.net and http://www.openaero.net . The development version is located at http://devel.openaero.net and is updated very frequently.
+The current stable version of OpenAero can be found at https://openaero.net and https://www.openaero.net . The development version is located at https://openaero.net/devel and is updated very frequently.
 
 
 = Creating rule checking files =
@@ -53,29 +53,31 @@ Once a copy has been made, OpenAero can be opened by opening the local index.htm
 Before diving right in, please take some time to get familiar with OpenAero's code. All of it is heavily commented so it should be possible to get a quick grasp of it workings. The main files are:
 
 BASE:
-  * index.html        Main page. Holds menus, predefined dialogs etc
+  * index.html                   Main page. Holds menus, predefined dialogs etc
 CONFIGURATION:
-  * config.js         All configuration options etc
-  * examples.js       Example sequences
-  * figuresYY.js      Figure definitions for year YY
-  * logo.js           Logo definitions, mostly as SVG
-  * language/en.js    Holds English user interaction texts
-  * language/_XX_.js  Holds language XX user interaction texts
-  * rules/rulesYY.js  Default rules and explanation of rules files format
-  * rules/rulesYY-_rules_.js  Specific (country) rule sets
+  * js/config.js                 All configuration options etc
+  * js/library.js                Library of sequences
+  * js/figuresYY.js              Figure definitions for year YY
+  * js/logo.js                   Logo definitions, mostly as SVG
+  * js/language/en.js            Holds English user interaction texts
+  * js/language/_XX_.js          Holds language XX user interaction texts
+  * js/rules/rulesYY.js          Default rules and explanation of rules files format
+  * js/rules/rulesYY-_rules_.js  Specific (country) rule sets
 SOFTWARE:
-  * OpenAero.js       The core of the system. All functions, user interaction etc
-  * jszip.js          Used to create ZIP files (e.g. for _Save figs separate_)
-  * sprintf.js        Used to create text with substitutions
-  * vkbeautify.js     Used to create good-looking XML output
+  * js/main.js                   The core of the system. All functions, user interaction etc
+  * js/jszip.js                  Used to create ZIP files (e.g. for _Save figs separate_)
+  * js/sprintf.js                Used to create text with substitutions
+  * js/vkbeautify.js             Used to create good-looking XML output
 STYLING:
-  * general.css       Main css file with all general declarations
-  * desktop.css       CSS for desktop use only
-  * mobile.css        CSS for mobile use only
+  * css/general.css               Main css file with all general declarations
+  * css/desktop.css               CSS for desktop use only
+  * css/desktop-largeMobile.css   CSS for desktop and large mobiles
+  * css/mobile.css                CSS for mobile use only
+  * css/smallMobile.css           CSS for small mobile use only
 
-So with respect to programming, most action takes place in OpenAero.js. To improve readability and prevent code repetitions many separate functions are used. Any action will usually have the effect of calling a number of these functions.
+So with respect to programming, most action takes place in main.js. To improve readability and prevent code repetitions many separate functions are used. Any action will usually have the effect of calling a number of these functions.
 
-Most actions will initially be triggered by "click", "change" etc... event handlers on an element in index.html. These handlers are all specified in function _addEventListeners_ in OpenAero.js. E.g. clicking on "Clear sequence" will trigger onClick="clearSequence()" which will start the corresponding function in OpenAero.js.
+Most actions will initially be triggered by "mousedown", "change" etc... event handlers on an element in index.html. These handlers are all specified in function _addEventListeners_ in main.js. E.g. clicking on "Clear sequence" will trigger clearSequence() which will start the corresponding function in main.js.
 
 = Functioning in a nutshell =
 
