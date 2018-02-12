@@ -23,6 +23,7 @@ To develop new functions of OpenAero, with the exception of new rules, a good un
 
 The current stable version of OpenAero can be found at https://openaero.net and https://www.openaero.net . The development version is located at https://openaero.net/devel and is updated very frequently.
 
+Beside the browser based version of OpenAero there are also apps for Android and iOS. These are compiled by Cordova and offer additional possibilities for users of Android and iOS devices. The apps are not (completely) open source.
 
 = Creating rule checking files =
 
@@ -42,7 +43,7 @@ After checking your rule file for correctness, you can send it to openaero.devel
 
 = Installing OpenAero locally =
 
-For regular users, OpenAero should be run from openaero.net . This assures the latest version is always available.
+For regular users, OpenAero should be run from openaero.net or app (Android, iOS or Chrome). This assures the latest version is always available.
 Developers however may want a local copy to see how changes to the code work out. Explanations on how to create a local copy of the source code can be found on the [https://github.com/OpenAero/main Source page].
 
 Once a copy has been made, OpenAero can be opened by opening the local index.html page from the OpenAero directory. Alternatively, the OpenAero directory can be put under your own webserver's directory and accessed by going to http://localhost/OpenAero
@@ -77,7 +78,7 @@ STYLING:
 
 So with respect to programming, most action takes place in main.js. To improve readability and prevent code repetitions many separate functions are used. Any action will usually have the effect of calling a number of these functions.
 
-Most actions will initially be triggered by "mousedown", "change" etc... event handlers on an element in index.html. These handlers are all specified in function _addEventListeners_ in main.js. E.g. clicking on "Clear sequence" will trigger clearSequence() which will start the corresponding function in main.js.
+Most actions will initially be triggered by "mousedown", "change" etc... event handlers on an element in index.html. These handlers are mostly specified in function _addEventListeners_ in main.js. E.g. clicking on "Clear sequence" will trigger clearSequence() which will start the corresponding function in main.js.
 
 = Functioning in a nutshell =
 
