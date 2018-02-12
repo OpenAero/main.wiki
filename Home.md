@@ -4,7 +4,7 @@ The latest version of the software is always presented when you are online, and 
 
 OpenAero should update automatically to the latest version whenever you are online and open OpenAero. However, if you suspect you do not have the latest version you can check this through About in the Help menu. If this shows you have an outdated version and you are using openaero.net on Google Chrome (but not as an app) it may help to clear the appCache. Enter chrome://appcache-internals in your address bar and Remove all entries that contain OpenAero.
 
-# Android, iOS and Chrome app
+### Android, iOS and Chrome app
 An app is available for most common platforms. Beside normal OpenAero functionality this offers:
 
 * improved handling of .seq sequence files on mobile devices
