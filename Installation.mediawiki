@@ -6,7 +6,7 @@ OpenAero does not need traditional installation and can be used on many differen
 
 = Details =
 
-The best supported browser is [http://www.google.com/chrome Google Chrome] which is available for Windows, OSX, Linux, [https://itunes.apple.com/en/app/chrome/id535886823 iOS] and [https://play.google.com/store/apps/details?id=com.android.chrome Android]. Other modern browsers may also run OpenAero, however there are some known issues with Internet Explorer, and Safari browsers.
+The best supported browser is [http://www.google.com/chrome Google Chrome] which is available for Windows, OSX, Linux, [https://itunes.apple.com/en/app/chrome/id535886823 iOS] and [https://play.google.com/store/apps/details?id=com.android.chrome Android]. Other modern browsers such as Microsoft Edge (2016 and later) may also run OpenAero. Internet Explorer is not supported.
 
 There are two ways of using OpenAero; online and offline.
 
@@ -16,20 +16,13 @@ Go to [http://openaero.net openaero.net] and you immediately have access to the 
 
 = Offline use =
 
-It is not necessary (and not recommended) to separately download OpenAero. It will be automatically installed in your browser and available for offline use whenever you visit [http://openaero.net openaero.net]. This will also ensure you always have the latest version.
+For most users it is not recommended to separately download OpenAero. It will be automatically installed in your browser whenever you visit [https://openaero.net openaero.net]. In many cases (Android, iOS, Windows 10) you will get the option of installing a specialised app. This will also ensure you always have the latest version.
 
-If you do want to download OpenAero separately:
-  * download OpenAero as a single ZIP file from https://github.com/OpenAero/main
-  * unzip the ZIP file to a location of your choice. As an example we will use "My Documents" (Windows)
-  * Open the openaero folder in My Documents
-  * If you have Google Chrome as your default browser, just click index.html
-  * If you have another browser as your default, right-click index.html and choose "Open with Google Chrome"
-  * You can now create a bookmark/link for OpenAero in your browser
-
-= Offline use on your own webserver =
-
-Follow the instructions above but unzip the folder to a location in your webserver's html directory.
-You can now use OpenAero from http://localhost/yourPath
+If you are a developer and do want to download OpenAero separately:
+* Install a web server. The [https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb Web Server for Chrome] is a lightweight option
+* Download OpenAero as a single ZIP file from https://github.com/OpenAero/main
+* Unzip the folder to a location in your webserver's html directory
+* You can now use OpenAero from http://localhost/yourPath
 
 = Installation and usage problems =
 
