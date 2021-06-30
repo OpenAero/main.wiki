@@ -33,7 +33,7 @@ For creating rule checking files, knowledge of Javascript or SVG are not require
 
 All rule files are named ruleYY-XXX.js where YY is the year and XXX the rules name. Power and Glider rules can be mixed in the same file. When using separate files, for Glider the rules file name should start with "glider-". So the rules for 2016 CIVA Glider are in rules16-glider-civa.js
 
-A description of the format can be found at the beginning of the rulesYY.js file, which is available in the [https://github.com/OpenAero/main source code]. In the source code you can also find various other (national) rule files to help you get started.
+A description of the format can be found at the beginning of the rulesYY.js file, which is available in the [https://github.com/OpenAero/main/tree/master/js/rules source code]. In the source code you can also find various other (national) rule files to help you get started.
 
 It's possible to import rule files into OpenAero from the browser. This is done through "Import rules file" which can be found in the "Tools" menu.
 A message will be presented indicating success or failure. The rules that have been loaded can also be checked through Chrome's Javascript Console (in Chrome's Tools menu). 
