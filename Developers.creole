@@ -7,7 +7,7 @@ If you're interested in doing this, there is some useful information on several 
 
 = Getting started =
 
-OpenAero is completely written in Javascript. Currently OpenAero is mostly tested on Google Chrome. Functioning on other browsers is considered a bonus.
+OpenAero is completely written in Javascript. Currently OpenAero is mostly tested on Google Chrome. Functioning on other browsers is considered a bonus (as of 2022, the Edge and Safari browser also work without flaw).
 The reasons for this are:
 * Chrome offers best support for modern HTML5 techniques that are needed for the functioning of complex web apps
 * Chrome is highly standards compliant. Even though some of it's features are not supported in other browsers now, it's expected that this will happen in the future
@@ -23,7 +23,7 @@ To develop new functions of OpenAero, with the exception of new rules, a good un
 
 The current stable version of OpenAero can be found at https://openaero.net and https://www.openaero.net . The development version is located at https://openaero.net/devel and is updated very frequently.
 
-Beside the browser based version of OpenAero there are also apps for Android and iOS. These are compiled by Cordova and offer additional possibilities for users of Android and iOS devices. The apps are not (completely) open source.
+Beside the browser based version of OpenAero there are also in-store apps for Android, iOS and Windows. The Android and iOS versions are compiled using Cordova and offer additional possibilities for users of Android and iOS devices. The apps are not (completely) open source. The Windows version is compiled using Visual Studio 2017.
 
 = Creating rule checking files =
 
