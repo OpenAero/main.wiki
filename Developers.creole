@@ -31,9 +31,9 @@ For creating rule checking files, knowledge of Javascript or SVG are not require
 * A thorough understanding of the rules to be coded
 * Understanding of Regular Expressions (regex)
 
-All rule files are named ruleYY-XXX.js where YY is the year and XXX the rules name. Power and Glider rules can be mixed in the same file. When using separate files, for Glider the rules file name should start with "glider-". So the rules for 2016 CIVA Glider are in rules16-glider-civa.js
+All rule files are named ruleYY-XXX.js where YY is the year and XXX the rules name. Power and Glider rules can be mixed in the same file. When using separate files, for Glider the rules file name should start with "glider-". So the rules for 2023 CIVA Glider are in rules23-glider-civa.js
 
-A description of the format can be found at the beginning of the rules22.js file, which is available at https://github.com/OpenAero/main/tree/master/js/rules. In the source code you can also find various other (national) rule files to help you get started.
+A description of the format can be found at the beginning of the rules23.js file, which is available at https://github.com/OpenAero/main/tree/master/js/rules. In the source code you can also find various other (national) rule files to help you get started.
 
 It's possible to import rule files into OpenAero from the browser. This is done through "Import rules file" which can be found in the "Tools" menu.
 A message will be presented indicating success or failure. The rules that have been loaded can also be checked through Chrome's Javascript Console (Chrome menu -> More Tools -> Developer Tools). 
@@ -44,9 +44,20 @@ After checking your rule file for correctness, you can send it to openaero.devel
 = Installing OpenAero locally =
 
 For regular users, OpenAero should be run from openaero.net or app (Android, iOS or Windows). This assures the latest version is always available.
-Developers however may want a local copy to see how changes to the code work out. Explanations on how to create a local copy of the source code can be found on the [https://github.com/OpenAero/main Source page].
+Developers however may want a local copy to see how changes to the code work out. To create a local copy of the source, go to https://github.com/OpenAero/main. There, you can create a clone of the project using Git (see below) or download a zip file of the code.
 
 Once a copy has been made, OpenAero can be opened by opening the local index.html page from the OpenAero directory. Alternatively, the OpenAero directory can be put under your own webserver's directory and accessed by going to http://localhost/OpenAero
+
+
+= Using GitHub to contribute code or rules =
+
+This is the preferred method, as it keeps track of changes and improves collaboration. The main branch of OpenAero is used for development. Releases are published separately. For the essentials, take a look at:
+
+https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/getting-started-with-github-desktop
+
+https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop
+
+https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/working-with-your-remote-repository-on-github-or-github-enterprise/creating-an-issue-or-pull-request
 
 
 = Adding/editing OpenAero code =
@@ -61,20 +72,20 @@ CONFIGURATION:
   * js/figuresYY.js              Figure definitions for year YY
   * js/logo.js                   Logo definitions, mostly as SVG
   * js/language/en.js            Holds English user interaction texts
-  * js/language/_XX_.js          Holds language XX user interaction texts
+  * js/language/XX.js            Holds language XX user interaction texts
   * js/rules/rulesYY.js          Default rules and explanation of rules files format
-  * js/rules/rulesYY-_rules_.js  Specific (country) rule sets
+  * js/rules/rulesYY-XXX.js.     Specific rule sets for association XXX
 SOFTWARE:
   * js/main.js                   The core of the system. All functions, user interaction etc
   * js/jszip.min.js              Used to create ZIP files (e.g. for _Save figs separate_)
   * js/vkbeautify.js             Used to create good-looking XML output
   * js/qrcode.min.js             Used to create sequence QR codes
 STYLING:
-  * css/general.css               Main css file with all general declarations
-  * css/desktop.css               CSS for desktop use only
-  * css/desktop-largeMobile.css   CSS for desktop and large mobiles
-  * css/mobile.css                CSS for mobile use only
-  * css/smallMobile.css           CSS for small mobile (smartphone) use only
+  * css/general.css              Main css file with all general declarations
+  * css/desktop.css              CSS for desktop use only
+  * css/desktop-largeMobile.css  CSS for desktop and large mobiles
+  * css/mobile.css               CSS for mobile use only
+  * css/smallMobile.css          CSS for small mobile (smartphone) use only
 
 So with respect to programming, most action takes place in main.js. To improve readability and prevent code repetitions many separate functions are used. Any action will usually have the effect of calling a number of these functions.
 
