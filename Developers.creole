@@ -7,7 +7,7 @@ If you're interested in doing this, there is some useful information on several 
 
 = Getting started =
 
-OpenAero is completely written in Javascript. Currently OpenAero is mostly tested on Google Chrome. Functioning on other browsers is considered a bonus (as of 2022, the Edge and Safari browser also work without flaw).
+OpenAero is completely written in Javascript. Currently OpenAero is mostly tested on Google Chrome. Functioning on other browsers is considered a bonus (as of 2023, the Edge and Safari browser also work flawlessly).
 The reasons for this are:
 * Chrome offers best support for modern HTML5 techniques that are needed for the functioning of complex web apps
 * Chrome is highly standards compliant. Even though some of it's features are not supported in other browsers now, it's expected that this will happen in the future
