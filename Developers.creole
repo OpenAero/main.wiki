@@ -31,9 +31,9 @@ For creating rule checking files, knowledge of Javascript or SVG are not require
 * A thorough understanding of the rules to be coded
 * Understanding of Regular Expressions (regex)
 
-All rule files are named ruleYY-XXX.js where YY is the year and XXX the rules name. Power and Glider rules can be mixed in the same file. When using separate files, for Glider the rules file name should start with "glider-". So the rules for 2023 CIVA Glider are in rules23-glider-civa.js
+All rule files are named rules-XXX.js where XXX is the rules name. Power and Glider rules can be mixed in the same file. When using separate files, for Glider the rules file name should start with "glider-". So the rules for 2025 CIVA Glider are in rules-glider-civa.js. The active year of the rules is stated at the beginning of the definition of each rules set.
 
-A description of the format can be found at the beginning of the rules23.js file, which is available at https://github.com/OpenAero/main/tree/master/js/rules. In the source code you can also find various other (national) rule files to help you get started.
+A description of the format can be found at the beginning of the rules.js file, which is available at https://github.com/OpenAero/main/tree/master/data/rules. In the source code you can also find various other (national) rule files to help you get started.
 
 It's possible to import rule files into OpenAero from the browser. This is done through "Import rules file" which can be found in the "Tools" menu.
 A message will be presented indicating success or failure. The rules that have been loaded can also be checked through Chrome's Javascript Console (Chrome menu -> More Tools -> Developer Tools). 
@@ -68,24 +68,25 @@ BASE:
   * index.html                   Main page. Holds menus, predefined dialogs etc
 CONFIGURATION:
   * js/config.js                 All configuration options etc
-  * js/library.js                Library of sequences
-  * js/figuresYY.js              Figure definitions for year YY
-  * js/logo.js                   Logo definitions, mostly as SVG
-  * js/language/en.js            Holds English user interaction texts
-  * js/language/XX.js            Holds language XX user interaction texts
-  * js/rules/rulesYY.js          Default rules and explanation of rules files format
-  * js/rules/rulesYY-XXX.js.     Specific rule sets for association XXX
+  * data/library.js              Library of sequences
+  * data/figures/figures.js      Figure definitions
+  * data/logo.js                 Logo definitions, mostly as SVG
+  * components/languages/en.js   Holds English user interaction texts
+  * components/languages/XX.js   Holds language XX user interaction texts
+  * data/rules/rules.js          Default rules and explanation of rules files format
+  * data/rules/rules-XXX.js      Specific rule sets for association XXX
 SOFTWARE:
   * js/main.js                   The core of the system. All functions, user interaction etc
+  * js/rulesWorker.js            Performs rule checking asynchronously in a Web Worker
   * js/jszip.min.js              Used to create ZIP files (e.g. for _Save figs separate_)
-  * js/vkbeautify.js             Used to create good-looking XML output
+  * js/vkbeautify.min.js         Used to create good-looking XML output
   * js/qrcode.min.js             Used to create sequence QR codes
 STYLING:
-  * css/general.css              Main css file with all general declarations
-  * css/desktop.css              CSS for desktop use only
-  * css/desktop-largeMobile.css  CSS for desktop and large mobiles
-  * css/mobile.css               CSS for mobile use only
-  * css/smallMobile.css          CSS for small mobile (smartphone) use only
+  * assets/css/general.css              Main css file with all general declarations
+  * assets/css/desktop.css              CSS for desktop use only
+  * assets/css/desktop-largeMobile.css  CSS for desktop and large mobiles
+  * assets/css/mobile.css               CSS for mobile use only
+  * assets/css/smallMobile.css          CSS for small mobile (smartphone) use only
 
 So with respect to programming, most action takes place in main.js. To improve readability and prevent code repetitions many separate functions are used. Any action will usually have the effect of calling a number of these functions.
 
