@@ -66,6 +66,7 @@ Before diving right in, please take some time to get familiar with OpenAero's co
 
 BASE:
   * index.html                   Main page. Holds menus, predefined dialogs etc
+
 CONFIGURATION:
   * js/config.js                 All configuration options etc
   * data/library.js              Library of sequences
@@ -75,12 +76,14 @@ CONFIGURATION:
   * components/languages/XX.js   Holds language XX user interaction texts
   * data/rules/rules.js          Default rules and explanation of rules files format
   * data/rules/rules-XXX.js      Specific rule sets for association XXX
+
 SOFTWARE:
   * js/main.js                   The core of the system. All functions, user interaction etc
   * js/rulesWorker.js            Performs rule checking asynchronously in a Web Worker
   * js/jszip.min.js              Used to create ZIP files (e.g. for _Save figs separate_)
   * js/vkbeautify.min.js         Used to create good-looking XML output
   * js/qrcode.min.js             Used to create sequence QR codes
+
 STYLING:
   * assets/css/general.css              Main css file with all general declarations
   * assets/css/desktop.css              CSS for desktop use only
